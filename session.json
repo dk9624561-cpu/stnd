@@ -1,27 +1,12 @@
 {
-  "jwt": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6IjE5MjgxOCIsImRldmljZV90eXBlIjoiMSIsInZlcnNpb24iOm51bGwsImlhdCI6MTc4Mzc5NDYwOCwiZXhwIjoxNzg1OTU0NjA4fQ.4_Zj4eVCgHDo7CVpagt48NJL_uMKYgcHrbniksxqTzY",
-  "user_id": "192818",
-  "mobile": "9650985776",
-  "device_id": "315811b043a633cb",
-  "user_name": "Mushkan",
+  "jwt": "",
+  "user_id": "",
+  "mobile": "",
+  "device_id": "",
+  "user_name": "",
   "tg_owner_id": 1820180727,
   "allowed_users": [
     8711649755
   ],
-  "user_sessions": {
-    "1820180727": {
-      "mobile": "9650985776",
-      "device_id": "315811b043a633cb",
-      "jwt": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6IjE5MjgxOCIsImRldmljZV90eXBlIjoiMSIsInZlcnNpb24iOm51bGwsImlhdCI6MTc4Mzc5NDYwOCwiZXhwIjoxNzg1OTU0NjA4fQ.4_Zj4eVCgHDo7CVpagt48NJL_uMKYgcHrbniksxqTzY",
-      "user_id": "192818",
-      "user_name": "Mushkan"
-    },
-    "8711649755": {
-      "mobile": "",
-      "device_id": "",
-      "jwt": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6IjE5MjgxOCIsImRldmljZV90eXBlIjoiMSIsInZlcnNpb24iOm51bGwsImlhdCI6MTc4Mzc5NDYwOCwiZXhwIjoxNzg1OTU0NjA4fQ.4_Zj4eVCgHDo7CVpagt48NJL_uMKYgcHrbniksxqTzY",
-      "user_id": "192818",
-      "user_name": ""
-    }
-  }
+  "user_sessions": {}
 }
