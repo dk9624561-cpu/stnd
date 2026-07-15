@@ -1,0 +1,8 @@
+requests
+pycryptodome
+telethon
+python-socks
+aiohttp
+yt-dlp
+cryptg
+

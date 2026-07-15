@@ -1,0 +1,1876 @@
+==================================================
+        SANSKRITI IAS BATCHES (ID >= 300)        
+==================================================
+
+Course ID  : 301
+Course Name: GS Foundation Batch - 10 C (Prayagraj)
+Price      : Rs. 70000 (MRP: Rs. 100000)
+Validity   : 31-Mar-2024 to 31-Mar-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 302
+Course Name: Offline Batch - F14
+Price      : Rs. 120000 (MRP: Rs. 140000)
+Validity   : 08-Apr-2024 to 31-Dec-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 306
+Course Name: UPPCS GS Foundation F - 11 (Live)
+Price      : Rs. 60000 (MRP: Rs. 100000)
+Validity   : 07-May-2024 to 07-May-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 307
+Course Name: GS Foundation Batch F - 14A (Live)
+Price      : Rs. 95000 (MRP: Rs. 120000)
+Validity   : 20-May-2024 to 20-May-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 311
+Course Name: GS Foundation Batch - 11 (Prayagraj)
+Price      : Rs. 80000 (MRP: Rs. 100000)
+Validity   : 06-May-2024 to 08-May-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 312
+Course Name: Revision Through Maps (State Wise)
+Price      : Rs. 75000
+Validity   : 08-May-2024 to 30-Jun-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 316
+Course Name: GS Foundation Batch F - 14A (Hybrid) GS - 1
+Price      : Rs. 125000 (MRP: Rs. 130000)
+Validity   : 20-May-2024 to 20-May-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 317
+Course Name: GS Foundation Batch F - 14A (Hybrid) GS - 2
+Price      : Rs. 125000 (MRP: Rs. 130000)
+Validity   : 20-May-2024 to 31-Aug-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 318
+Course Name: GS Foundation Batch F - 14 (Hybrid) GS - 2
+Price      : Rs. 125000 (MRP: Rs. 130000)
+Validity   : 08-Apr-2024 to 31-Aug-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 322
+Course Name: Optional History : 24 July (Live)
+Price      : Rs. 17500 (MRP: Rs. 45000)
+Validity   : 24-Jul-2024 to 31-Mar-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 329
+Course Name: GS Foundation Batch F - 15 (Live)
+Price      : Rs. 95000 (MRP: Rs. 120000)
+Validity   : 28-Jun-2024 to 28-Jun-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 330
+Course Name: UPPCS GS Foundation F - 11A (Live)
+Price      : Rs. 40000 (MRP: Rs. 100000)
+Validity   : 18-Jun-2024 to 18-Jun-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 332
+Course Name: CSAT Live Batch - 26 Dec
+Price      : Rs. 10000 (MRP: Rs. 35000)
+Validity   : 26-Dec-2024 to 31-Dec-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 333
+Course Name: GS Foundation Batch - 11A (Prayagraj)
+Price      : Rs. 80000 (MRP: Rs. 100000)
+Validity   : 18-Jun-2024 to 18-Jun-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 336
+Course Name: GS Foundation Batch F - 15 (Hybrid) GS - 1
+Price      : Rs. 120000 (MRP: Rs. 130000)
+Validity   : 28-Jun-2024 to 27-Jun-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 337
+Course Name: GS Foundation Batch F - 15 (Hybrid) GS - 2
+Price      : Rs. 95000 (MRP: Rs. 130000)
+Validity   : 28-Jun-2024 to 27-Jun-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 338
+Course Name: GS Batch Recorded Class - Polity 
+Price      : Rs. 90000 (MRP: Rs. 100000)
+Validity   : 27-Jun-2024 to 31-Dec-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 339
+Course Name: Offline Batch - F15
+Price      : Rs. 120000 (MRP: Rs. 140000)
+Validity   : 28-Jun-2024 to 28-Jun-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 343
+Course Name: GS Foundation Batch F - 15A (Live)
+Price      : Rs. 95000 (MRP: Rs. 120000)
+Validity   : 18-Jul-2024 to 18-Jul-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 344
+Course Name: UPPCS GS Foundation F - 12 (Live)
+Price      : Rs. 60000 (MRP: Rs. 100000)
+Validity   : 17-Jul-2024 to 17-Jul-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 356
+Course Name: GS Foundation Batch - 12 (Prayagraj)
+Price      : Rs. 80000 (MRP: Rs. 100000)
+Validity   : 17-Jul-2024 to 17-Jul-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 357
+Course Name: GS Foundation Batch F - 15A (Hybrid) GS - 1
+Price      : Rs. 120000 (MRP: Rs. 130000)
+Validity   : 18-Jul-2024 to 18-Jul-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 358
+Course Name: GS Foundation Batch F - 15A (Hybrid) GS - 2
+Price      : Rs. 95000 (MRP: Rs. 130000)
+Validity   : 18-Jul-2024 to 18-Jul-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 364
+Course Name: GS Foundation Batch F - 15B (Live)
+Price      : Rs. 95000 (MRP: Rs. 120000)
+Validity   : 27-Aug-2024 to 27-Aug-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 366
+Course Name: UPPCS GS Foundation F - 12A (Live)
+Price      : Rs. 60000 (MRP: Rs. 100000)
+Validity   : 08-Sep-2024 to 08-Oct-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 367
+Course Name: UPSC & PCS Exams Essay Writing Batch (VOD)
+Price      : Rs. 3999 (MRP: Rs. 12000)
+Validity   : 01-Aug-2024 to 31-Dec-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 368
+Course Name: PT 2026 : CSAT Batch (VOD)
+Price      : Rs. 4999 (MRP: Rs. 20000)
+Validity   : 01-Aug-2024 to 31-Jan-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 370
+Course Name: GS Foundation Batch F - 15B (Hybrid) GS - 1
+Price      : Rs. 120000 (MRP: Rs. 130000)
+Validity   : 27-Aug-2024 to 27-Aug-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 371
+Course Name: GS Foundation Batch F - 15B (Hybrid) GS - 2
+Price      : Rs. 95000 (MRP: Rs. 130000)
+Validity   : 27-Aug-2024 to 27-Aug-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 372
+Course Name: GS Foundation Batch Class - Internal Security F10
+Price      : Rs. 17500 (MRP: Rs. 45000)
+Validity   : 20-Aug-2024 to 30-Jun-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 373
+Course Name: Optional Geography Foundation Class 2024
+Price      : Rs. 15750 (MRP: Rs. 45000)
+Validity   : 20-Aug-2024 to 31-Dec-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 374
+Course Name: CSAT Batch - Prayagraj : 22 Aug
+Price      : Rs. 15000 (MRP: Rs. 25000)
+Validity   : 22-Aug-2024 to 31-Jan-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 375
+Course Name: GS Foundation Batch - 12A (Prayagraj)
+Price      : Rs. 80000 (MRP: Rs. 100000)
+Validity   : 25-Aug-2024 to 25-Aug-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 376
+Course Name: BPSC Foundation Batch - 9 (Live)
+Price      : Rs. 25000 (MRP: Rs. 50000)
+Validity   : 07-Oct-2024 to 31-Dec-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 379
+Course Name: GS Foundation Batch F - 16 (Live)
+Price      : Rs. 95000 (MRP: Rs. 120000)
+Validity   : 09-Dec-2024 to 09-Dec-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 382
+Course Name: GS Foundation Batch - 12B (Prayagraj)
+Price      : Rs. 80000 (MRP: Rs. 100000)
+Validity   : 08-Sep-2024 to 08-Sep-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 386
+Course Name: GS Special Batch for One Day Exam
+Price      : Rs. 199 (MRP: Rs. 3000)
+Validity   : 30-Sep-2024 to 31-Dec-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 387
+Course Name: GS Foundation Batch F - 16 (Hybrid) GS - 1
+Price      : Rs. 120000 (MRP: Rs. 130000)
+Validity   : 09-Dec-2024 to 09-Dec-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 388
+Course Name: GS Foundation Batch F - 16 (Hybrid) GS - 2
+Price      : Rs. 95000 (MRP: Rs. 130000)
+Validity   : 09-Dec-2024 to 09-Dec-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 389
+Course Name: CSAT Batch - Prayagraj : 16 Sep
+Price      : Rs. 15000 (MRP: Rs. 25000)
+Validity   : 16-Sep-2024 to 30-Jun-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 390
+Course Name: GS Batch Recorded Class - Polity CBP Sir
+Price      : Rs. 50000 (MRP: Rs. 100000)
+Validity   : 23-Sep-2024 to 31-Dec-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 391
+Course Name: UPPCS GS Foundation F - 12C
+Price      : Rs. 60000 (MRP: Rs. 100000)
+Validity   : 03-Oct-2024 to 04-Oct-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 392
+Course Name: GS Foundation Batch - 12C (Prayagraj)
+Price      : Rs. 80000 (MRP: Rs. 100000)
+Validity   : 04-Oct-2024 to 04-Oct-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 395
+Course Name: SSC GD - GS Special Batch
+Price      : Rs. 199 (MRP: Rs. 3000)
+Validity   : 16-Oct-2024 to 31-Dec-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 396
+Course Name: RRB - NTPC GS Special Batch
+Price      : Rs. 199 (MRP: Rs. 3000)
+Validity   : 16-Oct-2024 to 31-Jan-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 399
+Course Name: UPSC/UPPCS GS Foundation F - 12D
+Price      : Rs. 60000 (MRP: Rs. 100000)
+Validity   : 04-Dec-2024 to 03-Dec-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 400
+Course Name: GS Foundation Batch - 12D (Prayagraj)
+Price      : Rs. 80000 (MRP: Rs. 100000)
+Validity   : 14-Nov-2024 to 14-Oct-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 406
+Course Name: General Hindi for UPSC and All PCS Exams VOD
+Price      : Rs. 2500 (MRP: Rs. 10000)
+Validity   : 03-Dec-2024 to 31-Dec-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 408
+Course Name: NCERT Foundation Course (VOD)
+Price      : Rs. 2999 (MRP: Rs. 15000)
+Validity   : 01-Oct-2024 to 31-Mar-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 411
+Course Name: BPSC Foundation Batch - 11 (Live)
+Price      : Rs. 25000 (MRP: Rs. 50000)
+Validity   : 10-Jan-2025 to 31-May-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 414
+Course Name: RAS Foundation Course - 5 (18 Mar)
+Price      : Rs. 25000 (MRP: Rs. 50000)
+Validity   : 18-Mar-2025 to 18-Mar-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 416
+Course Name: Offline Batch - F16
+Price      : Rs. 120000 (MRP: Rs. 140000)
+Validity   : 09-Dec-2024 to 30-Jun-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 417
+Course Name: UPPCS GS Foundation F - 13
+Price      : Rs. 30000 (MRP: Rs. 100000)
+Validity   : 05-Jan-2025 to 05-Jan-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 419
+Course Name: UPSC GS Foundation (Pre + Mains) : Online Batch
+Price      : Rs. 40000 (MRP: Rs. 120000)
+Validity   : 23-Dec-2024 to 31-Dec-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 420
+Course Name: GS Foundation Batch F - 16 A (Live)
+Price      : Rs. 55000 (MRP: Rs. 120000)
+Validity   : 20-Jan-2025 to 20-Jan-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 421
+Course Name: UPSC 2025 - Prelims Guidance Program (PGP)
+Price      : Free
+Validity   : 29-Dec-2024 to 31-Jul-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 422
+Course Name: IAS Test Series 2025 : (GS + CSAT without NCERT)
+Price      : Rs. 3999 (MRP: Rs. 15000)
+Validity   : 29-Dec-2024 to 31-Dec-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 423
+Course Name: GS Foundation Batch - 13 (Prayagraj)
+Price      : Rs. 80000 (MRP: Rs. 100000)
+Validity   : 05-Jan-2025 to 05-Jan-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 424
+Course Name: GS Foundation Batch F - 16A (Hybrid) GS - 1
+Price      : Rs. 120000 (MRP: Rs. 130000)
+Validity   : 20-Jan-2025 to 20-Jan-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 425
+Course Name: GS Foundation Batch F - 16A (Hybrid) GS - 2
+Price      : Rs. 95000 (MRP: Rs. 130000)
+Validity   : 20-Jan-2025 to 20-Jan-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 429
+Course Name: BPSC Foundation Batch - 12 (Live)
+Price      : Rs. 25000 (MRP: Rs. 50000)
+Validity   : 07-Feb-2025 to 07-Feb-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 433
+Course Name: CSAT Live Batch 3 Feb 
+Price      : Rs. 10000 (MRP: Rs. 35000)
+Validity   : 03-Feb-2025 to 31-Dec-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 434
+Course Name: UPSC/UPPCS GS Foundation F - 13A
+Price      : Rs. 60000 (MRP: Rs. 100000)
+Validity   : 15-Feb-2025 to 15-Feb-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 435
+Course Name: GS Foundation Batch F - 16B(Live)
+Price      : Rs. 95000 (MRP: Rs. 110000)
+Validity   : 25-Mar-2025 to 26-Mar-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 436
+Course Name: GS Foundation Batch - 13A (Prayagraj)
+Price      : Rs. 80000 (MRP: Rs. 100000)
+Validity   : 15-Feb-2025 to 15-Feb-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 437
+Course Name: GS Foundation Batch F - 16B (Hybrid) GS - 1
+Price      : Rs. 120000 (MRP: Rs. 130000)
+Validity   : 26-Mar-2025 to 26-Mar-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 438
+Course Name: GS Foundation Batch F - 16B (Hybrid) GS - 2
+Price      : Rs. 95000 (MRP: Rs. 130000)
+Validity   : 26-Mar-2025 to 26-Mar-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 439
+Course Name: Optional History Live Batch
+Price      : Rs. 17500 (MRP: Rs. 45000)
+Validity   : 18-Feb-2025 to 30-Jun-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 440
+Course Name: BPSC Foundation Batch - 13 (Live)
+Price      : Rs. 25000 (MRP: Rs. 50000)
+Validity   : 20-Mar-2025 to 31-Aug-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 443
+Course Name: UP Mains Special Classes
+Price      : Rs. 10000
+Validity   : 28-Feb-2025 to 31-Jul-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 444
+Course Name: UPSC/UPPCS GS Foundation F - 13B
+Price      : Rs. 60000 (MRP: Rs. 100000)
+Validity   : 30-Mar-2025 to 30-Mar-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 446
+Course Name: UPPCS Mains Crash Course / Mentorship Program
+Price      : Rs. 5000 (MRP: Rs. 20000)
+Validity   : 17-Mar-2025 to 31-Dec-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 448
+Course Name: GS Foundation Batch - 13B (Prayagraj)
+Price      : Rs. 80000 (MRP: Rs. 100000)
+Validity   : 30-Mar-2025 to 30-Mar-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 450
+Course Name: GS Batch Recorded Class - Geography (F12)
+Price      : Rs. 50000 (MRP: Rs. 100000)
+Validity   : 27-Mar-2025 to 30-Jun-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 452
+Course Name: Offline Batch - F16B
+Price      : Rs. 120000 (MRP: Rs. 140000)
+Validity   : 26-Mar-2025 to 30-Jun-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 458
+Course Name: NCERT Test Series
+Price      : Rs. 499 (MRP: Rs. 2000)
+Validity   : 04-May-2025 to 31-Jul-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 460
+Course Name: UPSC/UPPCS GS Foundation -14
+Price      : Rs. 30000 (MRP: Rs. 100000)
+Validity   : 11-May-2025 to 11-May-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 461
+Course Name: GS Foundation Batch - 14 (Prayagraj)
+Price      : Rs. 80000 (MRP: Rs. 100000)
+Validity   : 10-Apr-2025 to 10-Apr-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 462
+Course Name: GS Foundation Batch F - 17 (Live)
+Price      : Rs. 50000 (MRP: Rs. 110000)
+Validity   : 05-May-2025 to 05-May-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 463
+Course Name: GS Foundation Batch F - 17 (Hybrid) GS - 1
+Price      : Rs. 120000 (MRP: Rs. 130000)
+Validity   : 05-May-2025 to 05-May-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 464
+Course Name: GS Foundation Batch F - 17 (Hybrid) GS - 2
+Price      : Rs. 95000 (MRP: Rs. 130000)
+Validity   : 05-May-2025 to 05-May-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 471
+Course Name: BPSC Foundation Batch - 15 (Live)
+Price      : Rs. 12999 (MRP: Rs. 50000)
+Validity   : 25-Jun-2025 to 25-Jun-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 475
+Course Name: GS Foundation Batch F - 17A (Live)
+Price      : Rs. 50000 (MRP: Rs. 110000)
+Validity   : 27-Jun-2025 to 27-Jun-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 476
+Course Name: UPSC/UPPCS GS Foundation - 14A(Live)
+Price      : Rs. 30000 (MRP: Rs. 100000)
+Validity   : 20-Jun-2025 to 25-Jun-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 477
+Course Name: General Hindi for UPSC and All PCS Exams - VOD
+Price      : Rs. 2500 (MRP: Rs. 10000)
+Validity   : 10-Jun-2025 to 31-Dec-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 478
+Course Name: 71st BPSC Prelims Target Batch - 10 June
+Price      : Rs. 4500 (MRP: Rs. 20000)
+Validity   : 10-Jun-2025 to 30-Jun-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 480
+Course Name: GS Foundation Batch -14A (Prayagraj)
+Price      : Rs. 80000 (MRP: Rs. 100000)
+Validity   : 22-Jun-2025 to 22-Jun-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 481
+Course Name: GS Foundation Batch F - 17A (Hybrid) GS - 1
+Price      : Rs. 120000 (MRP: Rs. 130000)
+Validity   : 27-Jun-2025 to 27-Jun-2030
+Purchased  : No
+--------------------------------------------------
+Course ID  : 482
+Course Name: GS Foundation Batch F - 17A (Hybrid) GS - 2
+Price      : Rs. 95000 (MRP: Rs. 130000)
+Validity   : 27-Jun-2025 to 27-Jun-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 484
+Course Name: UPSC Mains Mentorship Classroom Program - 2026
+Price      : Rs. 20000 (MRP: Rs. 40000)
+Validity   : 15-Jun-2025 to 15-Jul-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 485
+Course Name: 71st BPSC Prelims Target Batch - 30 June
+Price      : Rs. 4500 (MRP: Rs. 20000)
+Validity   : 30-Jun-2025 to 30-Jun-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 489
+Course Name: NCERT Batch - 20 (25 July)
+Price      : Rs. 5500 (MRP: Rs. 15000)
+Validity   : 25-Jul-2025 to 25-Jul-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 490
+Course Name: BPSC Mains Course - 10 (GS + Essay)
+Price      : Rs. 7500 (MRP: Rs. 25000)
+Validity   : 22-Jul-2025 to 22-Jul-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 491
+Course Name: MPPCS Foundation Course - 9 (28 Aug)
+Price      : Rs. 12999 (MRP: Rs. 50000)
+Validity   : 28-Aug-2025 to 28-Aug-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 492
+Course Name: RAS Foundation Course - 7 (15 Sept)
+Price      : Rs. 12999 (MRP: Rs. 50000)
+Validity   : 15-Sep-2025 to 15-Sep-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 493
+Course Name: UGC- Net/JRF PYQ
+Price      : Rs. 10000 (MRP: Rs. 20000)
+Validity   : 25-Jun-2025 to 31-Dec-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 494
+Course Name: Geography Optional Extra Class 
+Price      : Rs. 17500 (MRP: Rs. 45000)
+Validity   : 30-Jun-2025 to 30-Jun-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 495
+Course Name: UPPCS TARGET PT Batch : GS+CSAT (15 July)
+Price      : Rs. 15000 (MRP: Rs. 40000)
+Validity   : 15-Jul-2025 to 15-Jul-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 496
+Course Name: GS Batch Recorded Class - Ethics (F13)
+Price      : Rs. 85000 (MRP: Rs. 100000)
+Validity   : 03-Jul-2025 to 31-Dec-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 497
+Course Name: UPSC Mains Mentorship Classroom Program (Live) - 2026
+Price      : Rs. 18000 (MRP: Rs. 40000)
+Validity   : 15-Jun-2025 to 15-Jul-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 498
+Course Name: 71st BPSC Prelims Target Batch - 11 July
+Price      : Rs. 4500 (MRP: Rs. 20000)
+Validity   : 11-Jul-2025 to 11-Jul-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 499
+Course Name: BPSC Foundation Batch - 16 (Live)
+Price      : Rs. 12999 (MRP: Rs. 50000)
+Validity   : 24-Jul-2025 to 25-Jul-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 500
+Course Name: GS Foundation Batch F - 18 (Live)
+Price      : Rs. 50000 (MRP: Rs. 110000)
+Validity   : 30-Jul-2025 to 30-Jul-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 501
+Course Name: GS Foundation Batch F - 18 (Hybrid) GS - 1
+Price      : Rs. 120000 (MRP: Rs. 130000)
+Validity   : 30-Jul-2025 to 30-Jul-2030
+Purchased  : No
+--------------------------------------------------
+Course ID  : 502
+Course Name: UPSC+UPPCS GS Foundation 15 : Live From Prayagraj
+Price      : Rs. 40000 (MRP: Rs. 100000)
+Validity   : 14-Jul-2025 to 14-Jul-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 503
+Course Name: Optional Geography Live : 15 July
+Price      : Rs. 25000 (MRP: Rs. 45000)
+Validity   : 15-Jul-2025 to 15-Jul-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 504
+Course Name: GS Foundation Batch F - 18 (Hybrid) GS - 2
+Price      : Rs. 95000 (MRP: Rs. 130000)
+Validity   : 30-Jul-2025 to 30-Jul-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 505
+Course Name: GS Foundation Batch -F15 (Prayagraj)
+Price      : Rs. 80000 (MRP: Rs. 100000)
+Validity   : 14-Jul-2025 to 14-Jul-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 506
+Course Name: GS Batch Class - IR (F11 Prayagraj)
+Price      : Rs. 85000 (MRP: Rs. 100000)
+Validity   : 08-Jul-2025 to 31-Dec-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 507
+Course Name: Optional History Live - 31 July
+Price      : Rs. 17500 (MRP: Rs. 45000)
+Validity   : 31-Jul-2025 to 31-Jul-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 508
+Course Name: Optional Geography : 15 July (Hybrid)
+Price      : Rs. 35000 (MRP: Rs. 55000)
+Validity   : 15-Jul-2025 to 15-Jul-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 509
+Course Name: Optional Geography : 15 July (Prayagraj)
+Price      : Rs. 25000 (MRP: Rs. 55000)
+Validity   : 15-Jul-2025 to 15-Jul-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 510
+Course Name: UPPCS Foundation (P+M) Live Batch F - 1
+Price      : Rs. 30000 (MRP: Rs. 80000)
+Validity   : 11-Aug-2025 to 11-Aug-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 511
+Course Name: Geography Opt. Mentorship Program
+Price      : Rs. 13500 (MRP: Rs. 50000)
+Validity   : 15-Jul-2025 to 15-Jul-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 512
+Course Name: Optional History - 31 Jul (Hybrid)
+Price      : Rs. 25000 (MRP: Rs. 55000)
+Validity   : 31-Jul-2025 to 31-Jul-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 513
+Course Name: Optional History - 31 July (Prayagraj)
+Price      : Rs. 38000 (MRP: Rs. 45000)
+Validity   : 31-Jul-2025 to 31-Jul-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 514
+Course Name: GS Batch Recorded Class - Ancient History 
+Price      : Rs. 85000 (MRP: Rs. 100000)
+Validity   : 17-Jul-2025 to 17-Jul-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 515
+Course Name: UPPCS TARGET PT Batch : GS Only Package
+Price      : Rs. 9000 (MRP: Rs. 40000)
+Validity   : 28-Aug-2025 to 28-Aug-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 516
+Course Name: GS Batch Recorded Class- Indian Society (F12)
+Price      : Rs. 90000 (MRP: Rs. 100000)
+Validity   : 22-Jul-2025 to 22-Jul-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 517
+Course Name: UPSC+UPPCS GS Foundation 15A : Live From Prayagraj
+Price      : Rs. 35000 (MRP: Rs. 100000)
+Validity   : 30-Jul-2025 to 30-Jul-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 518
+Course Name: GS Foundation Batch -F15A (Prayagraj)
+Price      : Rs. 80000 (MRP: Rs. 100000)
+Validity   : 30-Jul-2025 to 30-Jul-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 519
+Course Name: Offline Batch - F18
+Price      : Rs. 120000 (MRP: Rs. 140000)
+Validity   : 31-Jul-2025 to 31-Jul-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 520
+Course Name: Compulsory English for UPSC Mains Exam
+Price      : Rs. 3150 (MRP: Rs. 10000)
+Validity   : 28-Aug-2025 to 28-Aug-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 521
+Course Name: UP RO/ARO Mains Course 2025
+Price      : Rs. 1999 (MRP: Rs. 8000)
+Validity   : 20-Aug-2025 to 20-Aug-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 522
+Course Name: NCERT Batch - 21 (25 Aug)
+Price      : Rs. 5500 (MRP: Rs. 15000)
+Validity   : 25-Aug-2025 to 25-Aug-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 523
+Course Name: BPSC Foundation Batch - 17 (Live)
+Price      : Rs. 12999 (MRP: Rs. 50000)
+Validity   : 15-Sep-2025 to 15-Sep-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 524
+Course Name: 71 BPSC Mains Course - 11 (GS + Essay)
+Price      : Rs. 7500 (MRP: Rs. 25000)
+Validity   : 10-Oct-2025 to 10-Oct-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 526
+Course Name: GS Foundation Batch F - 18A (Live)
+Price      : Rs. 50000 (MRP: Rs. 110000)
+Validity   : 22-Aug-2025 to 22-Aug-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 527
+Course Name: GS Foundation Batch F - 18A (Hybrid) GS - 1
+Price      : Rs. 120000 (MRP: Rs. 130000)
+Validity   : 22-Aug-2025 to 22-Aug-2030
+Purchased  : No
+--------------------------------------------------
+Course ID  : 528
+Course Name: GS Foundation Batch F - 18A (Hybrid) GS - 2
+Price      : Rs. 95000 (MRP: Rs. 130000)
+Validity   : 22-Aug-2025 to 22-Aug-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 529
+Course Name: UPSC+UPPCS GS Foundation F14B : Live From Prayagraj
+Price      : Rs. 30000 (MRP: Rs. 100000)
+Validity   : 24-Aug-2025 to 24-Aug-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 530
+Course Name: GS Foundation Batch - F14B (Prayagraj)
+Price      : Rs. 80000 (MRP: Rs. 100000)
+Validity   : 24-Aug-2025 to 24-Aug-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 531
+Course Name: UPPCS Foundation (P+M) Live Batch F - 2
+Price      : Rs. 25000 (MRP: Rs. 80000)
+Validity   : 10-Sep-2025 to 10-Sep-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 532
+Course Name: Optional Geography Live - 25 Aug
+Price      : Rs. 25000 (MRP: Rs. 55000)
+Validity   : 25-Aug-2025 to 25-Aug-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 533
+Course Name: Offline Batch - 18A
+Price      : Rs. 120000 (MRP: Rs. 140000)
+Validity   : 22-Aug-2025 to 22-Aug-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 534
+Course Name: History Optional Mentorship Program - 2026
+Price      : Rs. 7200 (MRP: Rs. 30000)
+Validity   : 05-Sep-2025 to 05-Sep-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 535
+Course Name: UP RO/ARO COURSE : P + M (25 Sept)
+Price      : Rs. 3999 (MRP: Rs. 10000)
+Validity   : 25-Sep-2025 to 25-Sep-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 536
+Course Name: Essay Batch for UPSC/PCS Exams - Live
+Price      : Rs. 7000 (MRP: Rs. 15000)
+Validity   : 05-Sep-2025 to 31-Aug-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 537
+Course Name: RO/ARO Mains Test Series 2025
+Price      : Rs. 1500 (MRP: Rs. 3000)
+Validity   : 31-Aug-2025 to 31-Aug-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 538
+Course Name: Geography for NET/JRF
+Price      : Rs. 15000 (MRP: Rs. 40000)
+Validity   : 02-Sep-2025 to 02-Sep-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 539
+Course Name: Essay Batch (Amit Sir)
+Price      : Rs. 5000 (MRP: Rs. 10000)
+Validity   : 05-Sep-2025 to 05-Sep-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 540
+Course Name: GS Foundation Batch - 18B (Live)
+Price      : Rs. 50000 (MRP: Rs. 110000)
+Validity   : 28-Sep-2025 to 28-Sep-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 541
+Course Name: GS Foundation Batch 18B (Hybrid) GS - 1
+Price      : Rs. 120000 (MRP: Rs. 130000)
+Validity   : 28-Sep-2025 to 28-Sep-2030
+Purchased  : No
+--------------------------------------------------
+Course ID  : 542
+Course Name: GS Foundation Batch 18B (Hybrid) GS - 2
+Price      : Rs. 95000 (MRP: Rs. 130000)
+Validity   : 28-Sep-2025 to 28-Sep-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 543
+Course Name: IAS Prelims Test Series 2026
+Price      : Rs. 4999 (MRP: Rs. 15000)
+Validity   : 05-Oct-2025 to 05-Oct-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 544
+Course Name: UPSC+UPPCS GS Foundation 16 : Live From Prayagraj
+Price      : Rs. 30000 (MRP: Rs. 100000)
+Validity   : 25-Sep-2025 to 25-Sep-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 545
+Course Name: GS Foundation Batch - 16 (Prayagraj)
+Price      : Rs. 80000 (MRP: Rs. 100000)
+Validity   : 25-Sep-2025 to 25-Sep-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 546
+Course Name: IAS Prelims: CSAT Course (Live Batch)
+Price      : Rs. 10000 (MRP: Rs. 40000)
+Validity   : 06-Oct-2025 to 06-Oct-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 548
+Course Name:  All India Current Affairs Test Series
+Price      : Free
+Validity   : 05-Oct-2025 to 05-Oct-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 549
+Course Name: UP RO/ARO Test Series - (5 Oct)
+Price      : Rs. 800 (MRP: Rs. 2000)
+Validity   : 05-Oct-2025 to 05-Oct-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 550
+Course Name: NCERT Batch - 22 (15 Oct)
+Price      : Rs. 5500 (MRP: Rs. 15000)
+Validity   : 15-Oct-2025 to 15-Oct-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 551
+Course Name: BPSC Foundation Batch - 18 (Live)
+Price      : Rs. 12999 (MRP: Rs. 50000)
+Validity   : 15-Oct-2025 to 15-Oct-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 552
+Course Name: Offline Batch - F18B
+Price      : Rs. 120000 (MRP: Rs. 140000)
+Validity   : 30-Sep-2025 to 30-Sep-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 553
+Course Name: UP RO/ARO COURSE : P + M (27 Oct)
+Price      : Rs. 3999 (MRP: Rs. 10000)
+Validity   : 27-Oct-2025 to 27-Oct-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 554
+Course Name: Optional Geography Foundation Class
+Price      : Rs. 15750 (MRP: Rs. 40000)
+Validity   : 03-Oct-2025 to 31-Dec-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 555
+Course Name: IAS Prelims: CSAT Course (Prayagraj  Batch)
+Price      : Rs. 10000 (MRP: Rs. 25000)
+Validity   : 06-Oct-2025 to 06-Oct-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 557
+Course Name: IAS Prelims: CSAT Course (Offline Batch)
+Price      : Rs. 10000
+Validity   : 05-Oct-2025 to 05-Oct-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 558
+Course Name: EN : UPPCS GS Foundation (PT + Mains)
+Price      : Rs. 25000 (MRP: Rs. 100000)
+Validity   : 30-Oct-2025 to 30-Apr-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 559
+Course Name: EN : UPSC GS Foundation (PT + Mains)
+Price      : Rs. 25000 (MRP: Rs. 100000)
+Validity   : 30-Oct-2025 to 30-Apr-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 560
+Course Name: Optional History : 09 Oct 2025
+Price      : Rs. 17500 (MRP: Rs. 45000)
+Validity   : 09-Oct-2025 to 09-Oct-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 561
+Course Name: UPPCS Foundation (P+M) Live Batch F - 3
+Price      : Rs. 20000 (MRP: Rs. 80000)
+Validity   : 14-Oct-2025 to 14-Oct-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 562
+Course Name: GS Foundation Batch - 18C (Live)
+Price      : Rs. 45000 (MRP: Rs. 110000)
+Validity   : 20-Nov-2025 to 20-Nov-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 563
+Course Name: UPSC+UPPCS GS Foundation 16A : Live From Prayagraj
+Price      : Rs. 25000 (MRP: Rs. 100000)
+Validity   : 03-Nov-2025 to 03-Nov-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 564
+Course Name: MPPCS Foundation Course - 10 (20 Nov)
+Price      : Rs. 8999 (MRP: Rs. 50000)
+Validity   : 20-Nov-2025 to 20-Nov-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 565
+Course Name: RAS Foundation Course - 8 (20 Nov)
+Price      : Rs. 8999 (MRP: Rs. 50000)
+Validity   : 20-Nov-2025 to 20-Nov-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 566
+Course Name: Optional Geography Live - 06 Dec
+Price      : Rs. 22500 (MRP: Rs. 45000)
+Validity   : 06-Dec-2025 to 06-Dec-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 567
+Course Name: UPSC Prelims Advanced Mentorship Program - 2026
+Price      : Rs. 13500 (MRP: Rs. 50000)
+Validity   : 16-Nov-2025 to 30-Jun-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 568
+Course Name: Optional Geography RDP Class 
+Price      : Rs. 50000 (MRP: Rs. 100000)
+Validity   : 16-Oct-2025 to 16-Oct-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 569
+Course Name: Geography Opt. Mentorship Program Recorded 2025
+Price      : Rs. 50000 (MRP: Rs. 100000)
+Validity   : 17-Oct-2025 to 17-Oct-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 571
+Course Name: GS Foundation Batch 18C (Hybrid) GS - 1
+Price      : Rs. 120000 (MRP: Rs. 130000)
+Validity   : 20-Nov-2025 to 20-Nov-2030
+Purchased  : No
+--------------------------------------------------
+Course ID  : 572
+Course Name: GS Foundation Batch 18C (Hybrid) GS - 2
+Price      : Rs. 95000 (MRP: Rs. 130000)
+Validity   : 20-Nov-2025 to 20-Nov-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 573
+Course Name: UPSC+UPPSC GS Foundation English Medium : (Demo Package)
+Price      : Free
+Validity   : 31-Oct-2025 to 31-Oct-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 574
+Course Name: UPPCS Demo GS Foundation (PT + Mains) English Medium
+Price      : Rs. 50000 (MRP: Rs. 100000)
+Validity   : 31-Oct-2025 to 31-Oct-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 575
+Course Name: GS Foundation Batch - 16A (Prayagraj)
+Price      : Rs. 80000 (MRP: Rs. 100000)
+Validity   : 03-Nov-2025 to 03-Nov-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 576
+Course Name: NCERT Batch - 23 (08 Dec)
+Price      : Rs. 2999 (MRP: Rs. 15000)
+Validity   : 08-Dec-2025 to 08-Dec-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 577
+Course Name: BPSC Foundation Batch - 19 (Live)
+Price      : Rs. 8999 (MRP: Rs. 50000)
+Validity   : 28-Nov-2025 to 28-Nov-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 578
+Course Name: UP RO/ARO COURSE : P + M (20 Dec)
+Price      : Rs. 3500 (MRP: Rs. 10000)
+Validity   : 20-Dec-2025 to 20-Dec-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 579
+Course Name: CSAT Live Batch: 12 Nov (From Prayagraj Center)
+Price      : Rs. 7000 (MRP: Rs. 25000)
+Validity   : 12-Nov-2025 to 12-Nov-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 580
+Course Name: UPPCS Mains 2025 Crash Course/Mentorship Program
+Price      : Rs. 7500 (MRP: Rs. 15000)
+Validity   : 07-Dec-2025 to 15-Dec-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 581
+Course Name: UPSC Prelims Advanced Mentorship Program Hybrid - 2026
+Price      : Rs. 30000 (MRP: Rs. 50000)
+Validity   : 14-Nov-2025 to 14-Nov-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 582
+Course Name: UPPCS Target Batch for Prelims and Mains - 2026
+Price      : Rs. 35000 (MRP: Rs. 80000)
+Validity   : 28-Nov-2025 to 28-May-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 583
+Course Name: UPPCS Foundation (P+M) Live Batch F - 4
+Price      : Rs. 15000 (MRP: Rs. 80000)
+Validity   : 20-Dec-2025 to 20-Dec-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 584
+Course Name: EN : UPPCS GS Foundation (PT + Mains) - 3 Dec
+Price      : Rs. 25000 (MRP: Rs. 100000)
+Validity   : 03-Dec-2025 to 03-Dec-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 585
+Course Name: EN : UPSC GS Foundation (PT + Mains) - 3 Dec
+Price      : Rs. 25000 (MRP: Rs. 100000)
+Validity   : 03-Dec-2025 to 03-Dec-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 586
+Course Name: UPSC+UPPCS GS Foundation 16B : Live From Prayagraj
+Price      : Rs. 25000 (MRP: Rs. 100000)
+Validity   : 01-Dec-2025 to 01-Dec-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 587
+Course Name: GS Foundation Batch - 16B (Prayagraj)
+Price      : Rs. 80000 (MRP: Rs. 100000)
+Validity   : 01-Dec-2025 to 01-Dec-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 588
+Course Name: UPSC+UPPCS GS Foundation : 16C Live From Prayagraj
+Price      : Rs. 30000 (MRP: Rs. 115000)
+Validity   : 15-Dec-2025 to 15-Dec-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 589
+Course Name: GS Foundation Batch - 16C (Prayagraj) 
+Price      : Rs. 80000 (MRP: Rs. 100000)
+Validity   : 15-Dec-2025 to 15-Dec-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 590
+Course Name: GS Foundation Batch - F19 (Live)
+Price      : Rs. 50000 (MRP: Rs. 120000)
+Validity   : 19-Jan-2026 to 19-Jan-2029
+Purchased  : No
+--------------------------------------------------
+Course ID  : 591
+Course Name: IAS Prelims Test Series 2026 Pack 2
+Price      : Rs. 3000 (MRP: Rs. 15000)
+Validity   : 28-Dec-2025 to 28-Dec-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 592
+Course Name: UPPCS Mains Test Series 2025 : 14 Dec
+Price      : Rs. 3000 (MRP: Rs. 10000)
+Validity   : 14-Dec-2025 to 14-Dec-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 594
+Course Name: UPPCS Mains GS Paper 5 & 6 - Live Course
+Price      : Rs. 1999 (MRP: Rs. 5000)
+Validity   : 22-Dec-2025 to 22-Dec-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 595
+Course Name: EN : UPSC+UPPCS GS Foundation - Hybrid Batch
+Price      : Rs. 25000 (MRP: Rs. 130000)
+Validity   : 30-Jan-2026 to 31-Jan-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 596
+Course Name: IAS Prelims: CSAT Course (Live Batch) 18 Dec
+Price      : Rs. 10000 (MRP: Rs. 40000)
+Validity   : 18-Dec-2025 to 18-Dec-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 597
+Course Name: IAS Prelims: CSAT Course (Hybrid Batch) 18 Dec
+Price      : Rs. 20000 (MRP: Rs. 50000)
+Validity   : 18-Dec-2025 to 18-Dec-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 598
+Course Name: MPPCS Foundation Course - 11 (20 March)
+Price      : Rs. 8999 (MRP: Rs. 50000)
+Validity   : 20-Mar-2026 to 20-Mar-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 599
+Course Name: Optional History : 06 Jan 2026
+Price      : Rs. 15750 (MRP: Rs. 45000)
+Validity   : 06-Jan-2026 to 06-Jan-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 600
+Course Name: NCERT Batch - 24 (27 Jan)
+Price      : Rs. 2999 (MRP: Rs. 15000)
+Validity   : 27-Jan-2026 to 27-Jan-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 601
+Course Name: BPSC Foundation Batch - 20 (Live)
+Price      : Rs. 8999 (MRP: Rs. 50000)
+Validity   : 10-Jan-2026 to 10-Jan-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 602
+Course Name: EN : BPSC GS Foundation Course (PT + Mains)
+Price      : Rs. 8999 (MRP: Rs. 50000)
+Validity   : 20-Feb-2026 to 20-Feb-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 603
+Course Name: UPSC+UPPCS GS Foundation F16D : Live From Prayagraj
+Price      : Rs. 25000 (MRP: Rs. 115000)
+Validity   : 09-Jan-2026 to 09-Jan-2029
+Purchased  : No
+--------------------------------------------------
+Course ID  : 604
+Course Name: FREE: UPSC Mains Answer Writing Guidance Program
+Price      : Free
+Validity   : 20-Jan-2026 to 20-Jan-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 605
+Course Name: GS Foundation Batch F16D - (Prayagraj)
+Price      : Rs. 80000 (MRP: Rs. 100000)
+Validity   : 09-Jan-2026 to 09-Jan-2029
+Purchased  : No
+--------------------------------------------------
+Course ID  : 606
+Course Name: GS Foundation Batch 19 Jan (Hybrid) F19 GS - 1
+Price      : Rs. 120000 (MRP: Rs. 130000)
+Validity   : 13-Jan-2026 to 13-Jan-2029
+Purchased  : No
+--------------------------------------------------
+Course ID  : 607
+Course Name: GS Foundation Batch 19 Jan (Hybrid) F19 GS - 2
+Price      : Rs. 95000 (MRP: Rs. 130000)
+Validity   : 13-Jan-2026 to 13-Jan-2029
+Purchased  : No
+--------------------------------------------------
+Course ID  : 608
+Course Name: FREE: UPSC Prelims 2026 – All India Test Series (English Medium)
+Price      : Free
+Validity   : 28-Dec-2025 to 30-Jun-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 609
+Course Name: UP Lekhpal Complete Batch 2026
+Price      : Rs. 799 (MRP: Rs. 3999)
+Validity   : 15-Jan-2026 to 15-Jan-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 610
+Course Name: Ethics Case Study by Rohit Sir
+Price      : Rs. 10000 (MRP: Rs. 20000)
+Validity   : 12-Jan-2026 to 31-Dec-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 611
+Course Name: EN : UPPCS GS Foundation (PT + Mains) - 12 Feb
+Price      : Rs. 25000 (MRP: Rs. 100000)
+Validity   : 30-Jan-2026 to 30-Jan-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 612
+Course Name: EN : UPSC GS Foundation (PT + Mains) - 12 Feb
+Price      : Rs. 25000 (MRP: Rs. 100000)
+Validity   : 30-Jan-2026 to 30-Jan-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 613
+Course Name: CSAT Live Batch: 19 Jan (From Prayagraj Center)
+Price      : Rs. 7000 (MRP: Rs. 25000)
+Validity   : 19-Jan-2026 to 19-Jan-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 614
+Course Name: GS Batch Modern History Classes F15
+Price      : Rs. 7500 (MRP: Rs. 75000)
+Validity   : 19-Jan-2026 to 19-Jan-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 615
+Course Name: GS Foundation Batch - 9 Feb (19A Live)
+Price      : Rs. 40000 (MRP: Rs. 120000)
+Validity   : 09-Feb-2026 to 09-Feb-2029
+Purchased  : No
+--------------------------------------------------
+Course ID  : 616
+Course Name: UPPCS Foundation (P+M) Live Batch F - 5
+Price      : Rs. 20000 (MRP: Rs. 80000)
+Validity   : 27-Jan-2026 to 27-Jan-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 617
+Course Name: GS Foundation Batch 9 Feb (Hybrid) F19A
+Price      : Rs. 120000 (MRP: Rs. 130000)
+Validity   : 09-Feb-2026 to 09-Feb-2029
+Purchased  : No
+--------------------------------------------------
+Course ID  : 618
+Course Name: UP Lekhpal Complete Batch 2026 - 10 Feb.
+Price      : Rs. 799 (MRP: Rs. 3999)
+Validity   : 10-Feb-2026 to 10-Feb-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 619
+Course Name: UPSC+UPPCS GS Foundation from Prayagraj 17 (Live)
+Price      : Rs. 30000 (MRP: Rs. 115000)
+Validity   : 17-Mar-2026 to 17-Mar-2029
+Purchased  : No
+--------------------------------------------------
+Course ID  : 620
+Course Name: Prelims Guidance Program (PGP) CSAT Class
+Price      : Rs. 9999 (MRP: Rs. 100000)
+Validity   : 07-Feb-2026 to 07-Feb-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 621
+Course Name: BPSC Foundation Course + Mentorship Program
+Price      : Rs. 8999 (MRP: Rs. 50000)
+Validity   : 10-Mar-2026 to 10-Mar-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 622
+Course Name: UPPCS Mock Interview Program 2026
+Price      : Rs. 9999 (MRP: Rs. 100000)
+Validity   : 11-Feb-2026 to 11-Feb-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 623
+Course Name: Geography Extra Class
+Price      : Rs. 9999 (MRP: Rs. 10000)
+Validity   : 12-Feb-2026 to 12-Feb-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 624
+Course Name: Allahabad High Court RO/ARO Batch
+Price      : Rs. 1999 (MRP: Rs. 10000)
+Validity   : 10-Mar-2026 to 10-Mar-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 625
+Course Name: GS Batch Recorded Class - General Science F15
+Price      : Rs. 9999 (MRP: Rs. 10000)
+Validity   : 16-Feb-2026 to 16-Feb-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 626
+Course Name: RAS Foundation Course - 9 
+Price      : Rs. 8999 (MRP: Rs. 50000)
+Validity   : 21-Apr-2026 to 21-Apr-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 627
+Course Name: GS Foundation Batch - 23 March (Live)
+Price      : Rs. 50000 (MRP: Rs. 120000)
+Validity   : 23-Mar-2026 to 23-Mar-2029
+Purchased  : No
+--------------------------------------------------
+Course ID  : 628
+Course Name: Science and Technology By Ravi Sir
+Price      : Rs. 9999 (MRP: Rs. 10000)
+Validity   : 23-Feb-2026 to 23-Feb-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 629
+Course Name: One Day Exam Courses: Watch Demo Class
+Price      : Free
+Validity   : 24-Feb-2026 to 24-Feb-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 630
+Course Name: UPPCS Foundation (P+M) Live Batch F - 6
+Price      : Rs. 20000 (MRP: Rs. 80000)
+Validity   : 12-Mar-2026 to 12-Mar-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 631
+Course Name: UP RO/ARO COURSE : P + M (20 Mar)
+Price      : Rs. 3299 (MRP: Rs. 10000)
+Validity   : 20-Mar-2026 to 20-Mar-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 632
+Course Name: GS Foundation Batch 17 - (Prayagraj)
+Price      : Rs. 80000 (MRP: Rs. 100000)
+Validity   : 15-Mar-2026 to 15-Mar-2029
+Purchased  : No
+--------------------------------------------------
+Course ID  : 633
+Course Name: UP Lekhpal Complete Batch 2026 - 10 Mar.
+Price      : Rs. 799 (MRP: Rs. 3999)
+Validity   : 10-Mar-2026 to 10-Mar-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 634
+Course Name: NCERT Batch - 25 (21 March)
+Price      : Rs. 3500 (MRP: Rs. 15000)
+Validity   : 21-Mar-2026 to 21-Mar-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 635
+Course Name: GS Foundation Batch 23 March (Hybrid)
+Price      : Rs. 120000 (MRP: Rs. 130000)
+Validity   : 23-Mar-2026 to 23-Mar-2029
+Purchased  : No
+--------------------------------------------------
+Course ID  : 636
+Course Name: Offline Batch - F19B
+Price      : Rs. 120000 (MRP: Rs. 140000)
+Validity   : 23-Mar-2026 to 23-Mar-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 637
+Course Name: EN : UPSC GS Foundation  - Polity class
+Price      : Rs. 50000 (MRP: Rs. 100000)
+Validity   : 24-Mar-2026 to 24-Mar-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 638
+Course Name: 73 BPSC Foundation + Mentorship Course - 15 Apr
+Price      : Rs. 8999 (MRP: Rs. 50000)
+Validity   : 15-Apr-2026 to 15-Apr-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 639
+Course Name: GS Batch Class - IR F16 Delhi
+Price      : Rs. 5000 (MRP: Rs. 100000)
+Validity   : 26-Mar-2026 to 26-Mar-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 640
+Course Name: GS Foundation Batch : Social Justice Shweta Mam
+Price      : Rs. 50000 (MRP: Rs. 100000)
+Validity   : 26-Mar-2026 to 26-Mar-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 641
+Course Name: MPPCS Foundation Course - 12 (22 May)
+Price      : Rs. 8999 (MRP: Rs. 50000)
+Validity   : 22-May-2026 to 22-May-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 642
+Course Name: Uttar Pradesh Lower PCS 2026
+Price      : Rs. 2599 (MRP: Rs. 10000)
+Validity   : 15-Apr-2026 to 15-Apr-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 643
+Course Name: UPPCS Foundation (P+M) Live Batch F - 7
+Price      : Rs. 20000 (MRP: Rs. 80000)
+Validity   : 30-Apr-2026 to 30-Apr-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 644
+Course Name: UPSC+UPPCS GS Foundation from Prayagraj 17A (Live)
+Price      : Rs. 35000 (MRP: Rs. 115000)
+Validity   : 03-Apr-2026 to 03-Apr-2029
+Purchased  : No
+--------------------------------------------------
+Course ID  : 646
+Course Name: GS Batch Recorded Class - Science and Tech F15
+Price      : Rs. 50000 (MRP: Rs. 100000)
+Validity   : 28-Mar-2026 to 28-Mar-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 647
+Course Name: GS Foundation Batch - 19B (Live)
+Price      : Rs. 55000 (MRP: Rs. 120000)
+Validity   : 01-Apr-2026 to 01-Apr-2029
+Purchased  : No
+--------------------------------------------------
+Course ID  : 648
+Course Name: GS Foundation Batch 19B (Hybrid)
+Price      : Rs. 110000 (MRP: Rs. 130000)
+Validity   : 01-Apr-2026 to 01-Apr-2029
+Purchased  : No
+--------------------------------------------------
+Course ID  : 649
+Course Name: EN : UPSC+UPPSC GS Foundation (P + M) - (13 Apr)
+Price      : Rs. 25000 (MRP: Rs. 100000)
+Validity   : 13-Mar-2026 to 13-Mar-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 650
+Course Name: Current Affairs Classes for UPSC PT 2026
+Price      : Free
+Validity   : 05-Apr-2026 to 30-Jun-2026
+Purchased  : Yes
+--------------------------------------------------
+Course ID  : 651
+Course Name: GS Foundation Batch - 17A(Prayagraj)
+Price      : Rs. 80000 (MRP: Rs. 100000)
+Validity   : 03-Apr-2026 to 03-Apr-2029
+Purchased  : No
+--------------------------------------------------
+Course ID  : 652
+Course Name: Allahabad High Court RO/ARO Batch - 15 April
+Price      : Rs. 1999 (MRP: Rs. 10000)
+Validity   : 15-Apr-2026 to 15-Apr-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 653
+Course Name: EN : NCERT Foundation Course
+Price      : Rs. 1 (MRP: Rs. 10000)
+Validity   : 01-May-2026 to 01-May-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 654
+Course Name: UPSSSC Forest Guard (रक्षक बैच) 2026
+Price      : Rs. 1199 (MRP: Rs. 10000)
+Validity   : 05-Jun-2026 to 05-Jun-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 655
+Course Name: EN : UPSC+UPPCS GS Foundation Hybrid - Batch 13 April
+Price      : Rs. 30000 (MRP: Rs. 130000)
+Validity   : 13-Apr-2026 to 13-Apr-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 656
+Course Name: EN : UPSC GS Foundation - Social Issues class
+Price      : Rs. 50000 (MRP: Rs. 100000)
+Validity   : 08-Apr-2026 to 08-Apr-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 657
+Course Name: UPPCS Prelims Test Series 2026
+Price      : Rs. 4500 (MRP: Rs. 15000)
+Validity   : 26-Apr-2026 to 26-Apr-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 658
+Course Name: Demo Classes :MPPCS Foundation Course
+Price      : Rs. 50000 (MRP: Rs. 100000)
+Validity   : 10-Apr-2026 to 10-Apr-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 659
+Course Name: Demo Classes : RAS Foundation Course
+Price      : Rs. 50000 (MRP: Rs. 100000)
+Validity   : 10-Apr-2026 to 10-Apr-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 660
+Course Name: Demo Classes : UP RO/ARO Course
+Price      : Rs. 50000 (MRP: Rs. 100000)
+Validity   : 10-Apr-2026 to 10-Apr-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 661
+Course Name: Demo Package for NCERT Foundation Course
+Price      : Free
+Validity   : 10-Apr-2026 to 10-Apr-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 662
+Course Name: Demo Package for UPPCS Foundation (Studio) Batch 
+Price      : Free
+Validity   : 10-Apr-2026 to 10-Apr-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 663
+Course Name: Demo Package for UPSC+ UPPCS Foundation 
+Price      : Free
+Validity   : 10-Apr-2026 to 10-Apr-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 664
+Course Name: Demo Classes :BPSC Foundation Course
+Price      : Free
+Validity   : 10-Apr-2026 to 10-Apr-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 665
+Course Name: Demo Classes : Allahabad High Court RO/ARO Batch
+Price      : Free
+Validity   : 10-Apr-2026 to 10-Apr-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 666
+Course Name: BPSC Current Affairs (Weekly Program)
+Price      : Free
+Validity   : 11-Apr-2026 to 11-Apr-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 667
+Course Name: IAS Prelims Test Series 2026 12 April
+Price      : Rs. 4999 (MRP: Rs. 10000)
+Validity   : 11-Apr-2026 to 11-Apr-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 668
+Course Name: GS Foundation New Live Batch F19C (4 May)
+Price      : Rs. 48000 (MRP: Rs. 120000)
+Validity   : 04-May-2026 to 04-May-2029
+Purchased  : No
+--------------------------------------------------
+Course ID  : 669
+Course Name: NCERT Batch - 26 (20 April)
+Price      : Rs. 2999 (MRP: Rs. 15000)
+Validity   : 20-Apr-2026 to 20-Apr-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 670
+Course Name: EN : UPSC GS Foundation Live : Delhi (15 Jun)
+Price      : Rs. 25000 (MRP: Rs. 130000)
+Validity   : 15-Jun-2026 to 15-Jun-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 671
+Course Name: UPSC+UPPCS GS Foundation 18 : Live From Prayagraj
+Price      : Rs. 30000 (MRP: Rs. 115000)
+Validity   : 01-May-2026 to 01-May-2029
+Purchased  : No
+--------------------------------------------------
+Course ID  : 672
+Course Name: UPSSSC MAHAPACK
+Price      : Rs. 2799 (MRP: Rs. 15000)
+Validity   : 04-May-2026 to 04-May-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 673
+Course Name: UP Lekhpal Test Series 2026
+Price      : Rs. 1 (MRP: Rs. 1000)
+Validity   : 20-Apr-2026 to 30-Jun-2026
+Purchased  : No
+--------------------------------------------------
+Course ID  : 674
+Course Name: UP RO/ARO COURSE : P + M (20 May)
+Price      : Rs. 3299 (MRP: Rs. 10000)
+Validity   : 20-May-2026 to 20-May-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 675
+Course Name: NCERT Fundamental Course - Hindi Medium
+Price      : Rs. 1 (MRP: Rs. 10000)
+Validity   : 01-Jul-2026 to 01-Jul-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 676
+Course Name: GS Foundation Batch 4 May 19C (Hybrid)
+Price      : Rs. 110000 (MRP: Rs. 130000)
+Validity   : 04-May-2026 to 04-May-2029
+Purchased  : No
+--------------------------------------------------
+Course ID  : 677
+Course Name: GS Foundation Batch - 18 (Prayagraj)
+Price      : Rs. 80000 (MRP: Rs. 100000)
+Validity   : 01-May-2026 to 01-May-2029
+Purchased  : No
+--------------------------------------------------
+Course ID  : 678
+Course Name: EN : UPSC GS Foundation - Geography
+Price      : Rs. 10000 (MRP: Rs. 100000)
+Validity   : 01-May-2026 to 01-May-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 679
+Course Name: GS Foundation Batch Live - F20 8 June
+Price      : Rs. 48000 (MRP: Rs. 135000)
+Validity   : 08-Jun-2026 to 08-Jun-2029
+Purchased  : No
+--------------------------------------------------
+Course ID  : 680
+Course Name: GS Foundation Batch 08 June F20 (Hybrid)
+Price      : Rs. 110000 (MRP: Rs. 130000)
+Validity   : 08-Jun-2026 to 08-Jun-2029
+Purchased  : No
+--------------------------------------------------
+Course ID  : 681
+Course Name: UPSC+UPPCS GS Foundation: Live From Prayagraj 17B (1 Jun)
+Price      : Rs. 30000 (MRP: Rs. 115000)
+Validity   : 01-Jun-2026 to 01-Jun-2029
+Purchased  : No
+--------------------------------------------------
+Course ID  : 682
+Course Name: GS Foundation Batch 17B - 01 June (Prayagraj)
+Price      : Rs. 80000 (MRP: Rs. 100000)
+Validity   : 01-Jun-2026 to 01-Jun-2029
+Purchased  : No
+--------------------------------------------------
+Course ID  : 683
+Course Name: UPSSSC PET - 2026 Target Batch
+Price      : Rs. 999 (MRP: Rs. 2999)
+Validity   : 05-Jun-2026 to 05-Jun-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 684
+Course Name: Geography Opt. Mentorship Program Demo
+Price      : Free
+Validity   : 11-May-2026 to 11-May-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 685
+Course Name: EN : UPPCS GS Foundation Live : Prayagraj 7 Jun
+Price      : Rs. 25000 (MRP: Rs. 100000)
+Validity   : 07-Jun-2026 to 07-Jun-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 686
+Course Name: EN : UPSC+UPPCS GS Foundation Hybrid : Prayagraj 7 June
+Price      : Rs. 39000 (MRP: Rs. 130000)
+Validity   : 07-Jun-2026 to 26-May-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 687
+Course Name: EN : UPSC GS Foundation Hybrid : Delhi (15 Jun)
+Price      : Rs. 39000 (MRP: Rs. 130000)
+Validity   : 15-Jun-2026 to 15-Jun-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 688
+Course Name: UPSSSC Sugarcane Supervisor - 2026 Target Batch
+Price      : Rs. 799 (MRP: Rs. 2999)
+Validity   : 05-May-2026 to 05-May-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 689
+Course Name: 73 BPSC Foundation + Mentorship Course - 15 Jun
+Price      : Rs. 8999 (MRP: Rs. 50000)
+Validity   : 15-May-2026 to 15-May-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 690
+Course Name: Uttar Pradesh Lower PCS 2026 (5 June)
+Price      : Rs. 2079 (MRP: Rs. 10000)
+Validity   : 05-Jun-2026 to 05-Jun-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 691
+Course Name: Allahabad High Court RO/ARO Batch - 5 June
+Price      : Rs. 1999 (MRP: Rs. 10000)
+Validity   : 05-Jun-2026 to 05-Jun-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 692
+Course Name: UPPCS Foundation (P+M) Live Batch F - 8
+Price      : Rs. 15000 (MRP: Rs. 80000)
+Validity   : 15-Jun-2026 to 15-Jun-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 693
+Course Name: Demo Classes :Uttar Pradesh Lower PCS 
+Price      : Free
+Validity   : 20-May-2026 to 20-May-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 694
+Course Name: Technical Assistant Group C – TARGET BATCH
+Price      : Rs. 799 (MRP: Rs. 2999)
+Validity   : 05-Jun-2026 to 05-Jun-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 695
+Course Name: AROHAN – UPPCS 2026 (PT + Mains Integrated) Program
+Price      : Rs. 15000 (MRP: Rs. 35000)
+Validity   : 07-Jun-2026 to 31-Jan-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 696
+Course Name: EN : SOCIOLOGY OPTIONAL BATCH (English Medium)
+Price      : Rs. 20000 (MRP: Rs. 40000)
+Validity   : 30-Jul-2026 to 30-Jul-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 697
+Course Name: EN : PSIR OPTIONAL BATCH (English Medium)
+Price      : Rs. 20000 (MRP: Rs. 40000)
+Validity   : 30-Jul-2026 to 30-Jul-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 698
+Course Name: UP RO/ARO COURSE : P + M (15 June)
+Price      : Rs. 3299 (MRP: Rs. 10000)
+Validity   : 15-Jun-2026 to 15-Jun-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 699
+Course Name: MPPCS Foundation Course - 13 (23 June)
+Price      : Rs. 8999 (MRP: Rs. 50000)
+Validity   : 23-Jun-2026 to 23-Jun-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 700
+Course Name: RAS Foundation Course + Mentorship Program
+Price      : Rs. 8999 (MRP: Rs. 50000)
+Validity   : 06-Jul-2026 to 07-Jul-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 701
+Course Name: Allahabad High Court 2026 : GROUP C & D
+Price      : Rs. 999 (MRP: Rs. 4999)
+Validity   : 29-Jun-2026 to 29-Jun-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 702
+Course Name: GS Batch Recorded Class - Art And Culture F15
+Price      : Rs. 9999 (MRP: Rs. 100000)
+Validity   : 04-Jun-2026 to 04-Jun-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 703
+Course Name: History Optional Foundation Batch - 15 June
+Price      : Rs. 15750 (MRP: Rs. 45000)
+Validity   : 15-Jun-2026 to 15-Jun-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 704
+Course Name: Optional History - 15 June (Hybrid)
+Price      : Rs. 40000 (MRP: Rs. 55000)
+Validity   : 15-Jun-2026 to 15-Jun-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 705
+Course Name: Optional History - 15 June (Prayagraj)
+Price      : Rs. 38000 (MRP: Rs. 45000)
+Validity   : 15-Jun-2026 to 15-Jun-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 706
+Course Name: History Optional Mentorship Program - 2027
+Price      : Rs. 8000 (MRP: Rs. 30000)
+Validity   : 13-Jun-2026 to 13-Jun-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 707
+Course Name: UPSSSC Auditor & Assistant Accountant 2026 – Adhikari Batch
+Price      : Rs. 1499 (MRP: Rs. 9999)
+Validity   : 01-Jul-2026 to 01-Jul-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 708
+Course Name: Political Science & International Relations (PSIR)
+Price      : Rs. 15750 (MRP: Rs. 40000)
+Validity   : 25-Jun-2026 to 25-Jun-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 709
+Course Name: GS Foundation Batch Live - 6 July
+Price      : Rs. 48000 (MRP: Rs. 135000)
+Validity   : 06-Jul-2026 to 06-Jul-2029
+Purchased  : No
+--------------------------------------------------
+Course ID  : 710
+Course Name: GS Foundation Batch 06 July (Hybrid)
+Price      : Rs. 105000 (MRP: Rs. 130000)
+Validity   : 06-Jul-2026 to 06-Jul-2029
+Purchased  : No
+--------------------------------------------------
+Course ID  : 711
+Course Name: EN : UPSC GS Foundation Live : Delhi (20 July)
+Price      : Rs. 25000 (MRP: Rs. 130000)
+Validity   : 20-Jul-2026 to 20-Jul-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 712
+Course Name: EN : UPSC GS Foundation Hybrid : Delhi (20 July)
+Price      : Rs. 49000 (MRP: Rs. 130000)
+Validity   : 20-Jul-2026 to 20-Jul-2028
+Purchased  : No
+--------------------------------------------------
+Course ID  : 713
+Course Name: Geography Opt. Foundation + Advance : Live Batch
+Price      : Rs. 20000 (MRP: Rs. 45000)
+Validity   : 30-Jun-2026 to 30-Jun-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 714
+Course Name: Geography Opt. Foundation + Advance : Hybrid Batch
+Price      : Rs. 40000 (MRP: Rs. 55000)
+Validity   : 30-Jun-2026 to 30-Jun-2027
+Purchased  : No
+--------------------------------------------------
+Course ID  : 715
+Course Name: Geography Opt. Foundation + Advance : Prayagraj Batch
+Price      : Rs. 40000 (MRP: Rs. 55000)
+Validity   : 30-Jun-2026 to 30-Jun-2027
+Purchased  : No
+--------------------------------------------------

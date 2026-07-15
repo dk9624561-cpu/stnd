@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+temp_downloads/
+.env
+*.log
+*.part
+*.temp
